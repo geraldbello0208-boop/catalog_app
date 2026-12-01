@@ -4,7 +4,17 @@
 **Course:** MOBPROG | Mobile App Development (Flutter)
 **Activity:** Laboratory Exercise 02 - Responsive Catalog UI
 
-A product catalog app with a list and grid layout, a detail screen, and a light and dark mode toggle. Screenshots are in the `screenshots` folder.
+A product catalog app with a list and grid layout, a detail screen, and a light and dark mode toggle.
+
+## Screenshots
+
+| List layout | Detail screen | Dark mode |
+|---|---|---|
+| <img src="Bello_Screenshot/list_layout.png" width="250"> | <img src="Bello_Screenshot/detail_screen.png" width="250"> | <img src="Bello_Screenshot/dark_mode.png" width="250"> |
+
+**Three-column grid**
+
+<img src="Bello_Screenshot/three_column_grid.png" width="760">
 
 ## Layout choices and breakpoints
 
