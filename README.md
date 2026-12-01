@@ -12,6 +12,10 @@ A product catalog app with a list and grid layout, a detail screen, and a light 
 |---|---|---|
 | <img src="Bello_Screenshot/list_layout.png" width="250"> | <img src="Bello_Screenshot/detail_screen.png" width="250"> | <img src="Bello_Screenshot/dark_mode.png" width="250"> |
 
+| Two-column grid |
+|---|
+| <img src="Bello_Screenshot/two_column_grid.png" width="250"> |
+
 **Three-column grid**
 
 <img src="Bello_Screenshot/three_column_grid.png" width="760">
